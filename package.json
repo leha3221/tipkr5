@@ -1,0 +1,16 @@
+{
+  "name": "bmi-simple",
+  "version": "1.0.0",
+  "description": "Простой калькулятор ИМТ",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
